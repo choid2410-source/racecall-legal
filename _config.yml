@@ -1,0 +1,5 @@
+title: 레이스콜
+lang: ko
+markdown: kramdown
+kramdown:
+  input: GFM
